@@ -1,0 +1,11 @@
+﻿  MFCmonitorDlg.cpp
+C:\Users\santi\Downloads\Proyecto ESP32\MonitorDef\MFCmonitor\MFCmonitor\MFCmonitorDlg.cpp(287,14): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/MFCmonitorDlg.cpp")
+  
+C:\Users\santi\Downloads\Proyecto ESP32\MonitorDef\MFCmonitor\MFCmonitor\MFCmonitorDlg.cpp(289,14): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/MFCmonitorDlg.cpp")
+  
+C:\Users\santi\Downloads\Proyecto ESP32\MonitorDef\MFCmonitor\MFCmonitor\MFCmonitorDlg.cpp(291,14): warning C4244: 'inicializando': conversión de 'double' a 'float'; posible pérdida de datos
+  (compilando archivo de origen "/MFCmonitorDlg.cpp")
+  
+  MFCmonitor.vcxproj -> C:\Users\santi\Downloads\Proyecto ESP32\MonitorDef\MFCmonitor\x64\Debug\MFCmonitor.exe
